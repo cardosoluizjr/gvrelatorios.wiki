@@ -1,4 +1,4 @@
-> procedure ReplaceString(ReplaceAll: Boolean; Source,OldString,NewString: String);
+``procedure ReplaceString(ReplaceAll: Boolean; Source,OldString,NewString: String);
 begin
   if ReplaceAll then
   begin
